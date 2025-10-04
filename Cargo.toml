@@ -3,4 +3,13 @@ name = "crypto_code_box"
 version = "0.1.0"
 edition = "2024"
 
+[workspace]
+members = [
+    "ccb-core",
+    "ccb-gui/src-tauri",
+]
+
+[workspace.dependencies]
+ccb-core = { path = "ccb-core" }
+
 [dependencies]
